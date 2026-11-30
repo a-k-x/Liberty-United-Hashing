@@ -8,4 +8,4 @@ This repository contains the C++ source, x86 Windows and Linux binaries, build i
 - [Build instructions](BUILDING.md)
 - [Third-party notices](lu_hash-THIRD-PARTY-NOTICES.txt)
 
-The included binaries are 32-bit (x86) only. There is no 64-bit Linux build.
+The included binaries are 32-bit (x86) only.

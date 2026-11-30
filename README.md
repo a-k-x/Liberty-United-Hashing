@@ -2,7 +2,7 @@
 
 `lu_hash` adds digest and password-hashing functions to Liberty United Squirrel scripts.
 
-This repository contains the C++ source, x86 Windows and Linux binaries, build instructions, Discord-ready documentation, and third-party notices.
+This repository contains the C++ source, x86 Windows and Linux binaries, build instructions, documentation, and third-party notices.
 
 - [Function reference and usage](lu_hash.md)
 - [Build instructions](BUILDING.md)

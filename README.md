@@ -7,5 +7,3 @@ This repository contains the C++ source, x86 Windows and Linux binaries, build i
 - [Function reference and usage](lu_hash.md)
 - [Build instructions](BUILDING.md)
 - [Third-party notices](lu_hash-THIRD-PARTY-NOTICES.txt)
-
-The included binaries are 32-bit (x86) only.

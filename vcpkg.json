@@ -1,0 +1,10 @@
+{
+  "name": "lu-hash",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "argon2",
+    "cryptopp",
+    "openssl",
+    "squirrel"
+  ]
+}

@@ -9,6 +9,7 @@ This repository contains the C++ source, x86 Windows and Linux binaries, build i
 - [Third-party notices](lu_hash-THIRD-PARTY-NOTICES.txt)
 
 **Download:** https://github.com/a-k-x/Liberty-United-Hashing/releases/tag/v1.0.0
+
 **Source:** https://github.com/a-k-x/Liberty-United-Hashing
 
 Includes **32-bit (x86)** Windows (`lu_hash.dll`) and Linux (`lu_hash.so`) binaries. Linux requires 32-bit `glibc`, `libstdc++.so.6`, and `libgcc_s.so.1`.
